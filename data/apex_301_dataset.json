@@ -1,0 +1,4026 @@
+[
+  {
+    "patient_id": "PAT-0001",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-01-20"
+      }
+    ],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0002",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": null,
+      "glucose": 88,
+      "creatinine": 1.1,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0003",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-01-20",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 14.5,
+      "glucose": 250,
+      "creatinine": 0.8,
+      "alt": 22
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Moderate",
+        "onset_date": "2025-01-25"
+      }
+    ],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0004",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 92,
+      "creatinine": 1.0,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-01-28"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0005",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0006",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 93,
+      "creatinine": 1.2,
+      "alt": 24
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-02-01"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0007",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 13.5,
+      "glucose": 85,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0008",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Follow-up",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 96,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-02-10"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0009",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Treatment",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 14.4,
+      "glucose": 89,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0010",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Follow-up",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-02-15"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0011",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Treatment",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0012",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Follow-up",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 87,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-02-22"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0013",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Treatment",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0014",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Follow-up",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 95,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-03-01"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0015",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Treatment",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 88,
+      "creatinine": 0.8,
+      "alt": 33
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0016",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Follow-up",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 90,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-03-10"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0017",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Treatment",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 14.4,
+      "glucose": 93,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0018",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Follow-up",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 86,
+      "creatinine": 1.0,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-03-15"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0019",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Treatment",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0020",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-18",
+      "visit_type": "Follow-up",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 89,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-03-22"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0021",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-22",
+      "visit_type": "Treatment",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 91,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0022",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-25",
+      "visit_type": "Follow-up",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 95,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-03-28"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0023",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-03-28",
+      "visit_type": "Treatment",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 87,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0024",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-04-01",
+      "visit_type": "Follow-up",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 92,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-04-05"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0025",
+    "site_id": "SITE-001",
+    "visit_data": {
+      "visit_date": "2025-04-05",
+      "visit_type": "Treatment",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0026",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-10",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 13.5,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 24
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-01-15"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0027",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-12",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0028",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 85,
+      "creatinine": 1.1,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-01-20"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0029",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0030",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-20",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 89,
+      "creatinine": 1.0,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-01-25"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0031",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 91,
+      "creatinine": 0.8,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0032",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 94,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-01-30"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0033",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Treatment",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 87,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0034",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Follow-up",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 90,
+      "creatinine": 1.0,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-02-05"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0035",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Treatment",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 93,
+      "creatinine": 0.8,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0036",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Follow-up",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 88,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-02-12"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0037",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Treatment",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 91,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0038",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Follow-up",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 95,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-02-20"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0039",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Treatment",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0040",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Follow-up",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 92,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-02-25"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0041",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Treatment",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 89,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0042",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Follow-up",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 94,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-03-05"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0043",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Treatment",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 87,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0044",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Follow-up",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 91,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-03-12"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0045",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Treatment",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0046",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Follow-up",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-03-18"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0047",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-18",
+      "visit_type": "Treatment",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0048",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-22",
+      "visit_type": "Follow-up",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 90,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-03-25"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0049",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-25",
+      "visit_type": "Treatment",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 93,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0050",
+    "site_id": "SITE-002",
+    "visit_data": {
+      "visit_date": "2025-03-28",
+      "visit_type": "Follow-up",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 86,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-04-01"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0051",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-05",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 89,
+      "creatinine": 0.8,
+      "alt": 33
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-01-10"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0052",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-08",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 92,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0053",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-10",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 85,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Moderate",
+        "onset_date": "2025-01-15"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0054",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-12",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 95,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0055",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 88,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-01-20"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0056",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 91,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0057",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-20",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Mild",
+        "onset_date": "2025-01-25"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0058",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Treatment",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 87,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0059",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Follow-up",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 90,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Moderate",
+        "onset_date": "2025-01-30"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0060",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Treatment",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 93,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0061",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Follow-up",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 86,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-02-05"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0062",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Treatment",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0063",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Follow-up",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-02-12"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0064",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Treatment",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 88,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0065",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Follow-up",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Moderate",
+        "onset_date": "2025-02-18"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0066",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Treatment",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0067",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Follow-up",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-02-25"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0068",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Treatment",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 87,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0069",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Follow-up",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Mild",
+        "onset_date": "2025-03-05"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0070",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Treatment",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 93,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0071",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Follow-up",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Moderate",
+        "onset_date": "2025-03-12"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0072",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Treatment",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 91,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0073",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Follow-up",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-03-18"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0074",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-03-18",
+      "visit_type": "Treatment",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0075",
+    "site_id": "SITE-003",
+    "visit_data": {
+      "visit_date": "2025-03-22",
+      "visit_type": "Follow-up",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-03-25"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0076",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-03",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 89,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-01-08"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0077",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-05",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0078",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-08",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-01-12"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0079",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-10",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0080",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-12",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 87,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-01-15"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0081",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0082",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 93,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-01-22"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0083",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-20",
+      "visit_type": "Treatment",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0084",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Follow-up",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 91,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-01-25"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0085",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Treatment",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0086",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Follow-up",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-02-01"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0087",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Treatment",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0088",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Follow-up",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 85,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-02-08"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0089",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Treatment",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0090",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Follow-up",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 87,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-02-15"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0091",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Treatment",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 90,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0092",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Follow-up",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 93,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-02-22"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0093",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Treatment",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 86,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0094",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Follow-up",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-03-01"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0095",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Treatment",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0096",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Follow-up",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 88,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Moderate",
+        "onset_date": "2025-03-08"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0097",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Treatment",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0098",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Follow-up",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-03-15"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0099",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Treatment",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0100",
+    "site_id": "SITE-004",
+    "visit_data": {
+      "visit_date": "2025-03-18",
+      "visit_type": "Follow-up",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 87,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-03-22"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0101",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-02",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-01-07"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0102",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-04",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 93,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0103",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-07",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-01-12"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0104",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-10",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 91,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0105",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-12",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-01-17"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0106",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0107",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-01-22"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0108",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-20",
+      "visit_type": "Treatment",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 85,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0109",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Follow-up",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-01-27"
+      }
+    ],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0110",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Treatment",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 87,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0111",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Follow-up",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 90,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-02-02"
+      }
+    ],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0112",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Treatment",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 93,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0113",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Follow-up",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 86,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-02-08"
+      }
+    ],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0114",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Treatment",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0115",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Follow-up",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-02-15"
+      }
+    ],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0116",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Treatment",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 88,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0117",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Follow-up",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-02-22"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0118",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Treatment",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0119",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Follow-up",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Moderate",
+        "onset_date": "2025-03-01"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0120",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Treatment",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 87,
+      "creatinine": 1.2,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0121",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Follow-up",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-03-08"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0122",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Treatment",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 93,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0123",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Follow-up",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Moderate",
+        "onset_date": "2025-03-15"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0124",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Treatment",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 91,
+      "creatinine": 1.1,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0125",
+    "site_id": "SITE-005",
+    "visit_data": {
+      "visit_date": "2025-03-18",
+      "visit_type": "Follow-up",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-03-22"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0126",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-01",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Mild",
+        "onset_date": "2025-01-06"
+      }
+    ],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0127",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-03",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0128",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-06",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 85,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Moderate",
+        "onset_date": "2025-01-11"
+      }
+    ],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0129",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-08",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0130",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-11",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 87,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-01-16"
+      }
+    ],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0131",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 90,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0132",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 93,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-01-22"
+      }
+    ],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0133",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Treatment",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 86,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0134",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Follow-up",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Moderate",
+        "onset_date": "2025-01-30"
+      }
+    ],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0135",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Treatment",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0136",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Follow-up",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 88,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-02-05"
+      }
+    ],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0137",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Treatment",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0138",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Follow-up",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Mild",
+        "onset_date": "2025-02-12"
+      }
+    ],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0139",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Treatment",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0140",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Follow-up",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 87,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Moderate",
+        "onset_date": "2025-02-18"
+      }
+    ],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0141",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Treatment",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0142",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Follow-up",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 93,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-02-25"
+      }
+    ],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0143",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Treatment",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0144",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Follow-up",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 91,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-03-05"
+      }
+    ],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0145",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Treatment",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0146",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Follow-up",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-03-12"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0147",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Treatment",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0148",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Follow-up",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 85,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Moderate",
+        "onset_date": "2025-03-18"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0149",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-03-18",
+      "visit_type": "Treatment",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0150",
+    "site_id": "SITE-006",
+    "visit_data": {
+      "visit_date": "2025-03-22",
+      "visit_type": "Follow-up",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 87,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Mild",
+        "onset_date": "2025-03-25"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0151",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2024-12-28",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 90,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-01-02"
+      }
+    ],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0152",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2024-12-30",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 93,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0153",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-02",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 86,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Moderate",
+        "onset_date": "2025-01-07"
+      }
+    ],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0154",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-05",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0155",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-08",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-01-12"
+      }
+    ],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0156",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-12",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 88,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0157",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-01-20"
+      }
+    ],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0158",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Treatment",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0159",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Follow-up",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Moderate",
+        "onset_date": "2025-01-25"
+      }
+    ],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0160",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Treatment",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 87,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0161",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Follow-up",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Mild",
+        "onset_date": "2025-02-02"
+      }
+    ],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0162",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Treatment",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 93,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0163",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Follow-up",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Moderate",
+        "onset_date": "2025-02-08"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0164",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Treatment",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 91,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0165",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Follow-up",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2025-02-15"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0166",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Treatment",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0167",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Follow-up",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-02-22"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0168",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Treatment",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 85,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0169",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Follow-up",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-03-01"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0170",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Treatment",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 87,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0171",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Follow-up",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 90,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Moderate",
+        "onset_date": "2025-03-08"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0172",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Treatment",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 93,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0173",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Follow-up",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 86,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Mild",
+        "onset_date": "2025-03-15"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0174",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Treatment",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0175",
+    "site_id": "SITE-007",
+    "visit_data": {
+      "visit_date": "2025-03-18",
+      "visit_type": "Follow-up",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Moderate",
+        "onset_date": "2025-03-22"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0176",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2024-12-25",
+      "visit_type": "Screening",
+      "visit_number": 1
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 88,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Mild",
+        "onset_date": "2024-12-30"
+      }
+    ],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0177",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2024-12-28",
+      "visit_type": "Baseline",
+      "visit_number": 2
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0178",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2024-12-30",
+      "visit_type": "Treatment",
+      "visit_number": 3
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Moderate",
+        "onset_date": "2025-01-04"
+      }
+    ],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0179",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-02",
+      "visit_type": "Treatment",
+      "visit_number": 4
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0180",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-05",
+      "visit_type": "Follow-up",
+      "visit_number": 5
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 87,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Mild",
+        "onset_date": "2025-01-10"
+      }
+    ],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0181",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-08",
+      "visit_type": "Follow-up",
+      "visit_number": 6
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 90,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0182",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-12",
+      "visit_type": "Treatment",
+      "visit_number": 7
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 93,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-01-17"
+      }
+    ],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0183",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-15",
+      "visit_type": "Treatment",
+      "visit_number": 8
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 86,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": "invalid_site"
+  },
+  {
+    "patient_id": "PAT-0184",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-18",
+      "visit_type": "Follow-up",
+      "visit_number": 9
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 91,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-01-22"
+      }
+    ],
+    "anomaly_type": "missing_visit"
+  },
+  {
+    "patient_id": "PAT-0185",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-22",
+      "visit_type": "Treatment",
+      "visit_number": 10
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 94,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": "lab_unit_mismatch"
+  },
+  {
+    "patient_id": "PAT-0186",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-25",
+      "visit_type": "Follow-up",
+      "visit_number": 11
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 88,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-01-30"
+      }
+    ],
+    "anomaly_type": "duplicate_patient"
+  },
+  {
+    "patient_id": "PAT-0187",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-01-28",
+      "visit_type": "Treatment",
+      "visit_number": 12
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 92,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": "future_date"
+  },
+  {
+    "patient_id": "PAT-0188",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-01",
+      "visit_type": "Follow-up",
+      "visit_number": 13
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 85,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Moderate",
+        "onset_date": "2025-02-05"
+      }
+    ],
+    "anomaly_type": "missing_data"
+  },
+  {
+    "patient_id": "PAT-0189",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-05",
+      "visit_type": "Treatment",
+      "visit_number": 14
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 95,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": "out_of_range"
+  },
+  {
+    "patient_id": "PAT-0190",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-08",
+      "visit_type": "Follow-up",
+      "visit_number": 15
+    },
+    "lab_values": {
+      "hemoglobin": 13.8,
+      "glucose": 87,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Fatigue",
+        "severity": "Mild",
+        "onset_date": "2025-02-12"
+      }
+    ],
+    "anomaly_type": "inconsistent_entry"
+  },
+  {
+    "patient_id": "PAT-0191",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-12",
+      "visit_type": "Treatment",
+      "visit_number": 16
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 90,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0192",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-15",
+      "visit_type": "Follow-up",
+      "visit_number": 17
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 93,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Dizziness",
+        "severity": "Moderate",
+        "onset_date": "2025-02-18"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0193",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-18",
+      "visit_type": "Treatment",
+      "visit_number": 18
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 86,
+      "creatinine": 0.9,
+      "alt": 29
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0194",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-22",
+      "visit_type": "Follow-up",
+      "visit_number": 19
+    },
+    "lab_values": {
+      "hemoglobin": 13.6,
+      "glucose": 91,
+      "creatinine": 1.0,
+      "alt": 26
+    },
+    "adverse_events": [
+      {
+        "term": "Cough",
+        "severity": "Mild",
+        "onset_date": "2025-02-25"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0195",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-02-25",
+      "visit_type": "Treatment",
+      "visit_number": 20
+    },
+    "lab_values": {
+      "hemoglobin": 14.3,
+      "glucose": 94,
+      "creatinine": 0.8,
+      "alt": 31
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0196",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-03-01",
+      "visit_type": "Follow-up",
+      "visit_number": 21
+    },
+    "lab_values": {
+      "hemoglobin": 14.0,
+      "glucose": 88,
+      "creatinine": 1.2,
+      "alt": 28
+    },
+    "adverse_events": [
+      {
+        "term": "Rash",
+        "severity": "Moderate",
+        "onset_date": "2025-03-05"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0197",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-03-05",
+      "visit_type": "Treatment",
+      "visit_number": 22
+    },
+    "lab_values": {
+      "hemoglobin": 13.7,
+      "glucose": 92,
+      "creatinine": 0.9,
+      "alt": 30
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0198",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-03-08",
+      "visit_type": "Follow-up",
+      "visit_number": 23
+    },
+    "lab_values": {
+      "hemoglobin": 14.2,
+      "glucose": 85,
+      "creatinine": 1.0,
+      "alt": 25
+    },
+    "adverse_events": [
+      {
+        "term": "Headache",
+        "severity": "Mild",
+        "onset_date": "2025-03-12"
+      }
+    ],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0199",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-03-12",
+      "visit_type": "Treatment",
+      "visit_number": 24
+    },
+    "lab_values": {
+      "hemoglobin": 13.9,
+      "glucose": 95,
+      "creatinine": 0.8,
+      "alt": 32
+    },
+    "adverse_events": [],
+    "anomaly_type": null
+  },
+  {
+    "patient_id": "PAT-0200",
+    "site_id": "SITE-008",
+    "visit_data": {
+      "visit_date": "2025-03-15",
+      "visit_type": "Follow-up",
+      "visit_number": 25
+    },
+    "lab_values": {
+      "hemoglobin": 14.1,
+      "glucose": 87,
+      "creatinine": 1.1,
+      "alt": 27
+    },
+    "adverse_events": [
+      {
+        "term": "Nausea",
+        "severity": "Moderate",
+        "onset_date": "2025-03-20"
+      }
+    ],
+    "anomaly_type": null
+  }
+]
